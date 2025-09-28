@@ -1,0 +1,13 @@
+# Web Framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# ML / AI
+torch --index-url [https://download.pytorch.org/whl/cu118](https://download.pytorch.org/whl/cu118)
+transformers
+accelerate
+sentencepiece # Often a dependency for tokenizers
+
+# For model processing
+huggingface-hub
